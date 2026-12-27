@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>座舱瞬间 · HMI MOMENTS — 一屏，一个座舱瞬间</title>
+<meta name="description" content="从 97 条座舱交互模式里，挑出 12 个值得被看见的瞬间。一屏一张高清影像，只讲一件事。Cobalt Kinetic Minimalism 视觉图鉴。">
+<meta name="theme-color" content="#06080e">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="座舱瞬间 · HMI MOMENTS">
+<meta property="og:description" content="一屏一张高清影像，只讲一个座舱瞬间。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="座舱瞬间 · HMI MOMENTS">
+<meta name="twitter:description" content="一屏一张高清影像，只讲一个座舱瞬间。">
+<meta name="twitter:image" content="assets/og-cover.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/roboto-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#deck">跳到影像</a>
+<div class="page-progress" aria-hidden="true"><i id="pageProgress"></i></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="座舱瞬间首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30" fill="none">
+          <defs>
+            <radialGradient id="bm-orb" cx=".36" cy=".3" r=".75">
+              <stop stop-color="#eaf3ff"/><stop offset=".45" stop-color="#7fb2ff"/><stop offset="1" stop-color="#2f57e0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="16" cy="16" r="15" fill="#0b1024" stroke="rgba(140,175,255,.42)"/>
+          <ellipse cx="16" cy="16.5" rx="13" ry="5" stroke="rgba(190,215,255,.55)" stroke-width="1" transform="rotate(-24 16 16.5)"/>
+          <circle cx="16" cy="16" r="6.6" fill="url(#bm-orb)"/>
+          <circle cx="26" cy="11.4" r="1.35" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="brand-word"><b>座舱瞬间</b><small>HMI MOMENTS</small></span>
+    </a>
+    <nav class="nav-menu" aria-label="主导航">
+      <a class="nav-link" href="#deck">影像</a>
+      <button class="nav-link" type="button" data-open-index>索引</button>
+      <a class="nav-link" href="https://linjunwu985-alt.github.io/hmi-pattern-library/" target="_blank" rel="noopener">完整模式库 <span class="nav-ext" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="nav-actions">
+      <button class="nav-search" type="button" data-open-index aria-label="打开索引搜索">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="m16 16 4.2 4.2"/></svg>
+        <span>搜索</span><kbd>⌘K</kbd>
+      </button>
+      <button class="nav-index" type="button" data-open-index>精品索引 <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="hero-field" aria-hidden="true">
+      <div class="hero-nebula"></div>
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-top-scrim"></div>
+      <div class="hero-veil"></div>
+      <div class="hero-ruler"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-pill"><i aria-hidden="true"></i>CURATED VISUAL ATLAS · 12 个座舱瞬间</p>
+      <h1 id="heroTitle" aria-label="用一段路，看懂座舱。">
+        <span aria-hidden="true">用</span>
+        <span class="hero-phrase" aria-hidden="true"><span class="hero-keyword" id="heroKeyword">一段路</span></span>
+        <span aria-hidden="true">看懂座舱。</span>
+      </h1>
+      <p class="hero-sub">从 97 条座舱交互模式里，挑出 12 个值得被看见的瞬间。<br>一屏一张高清影像，只讲一件事。</p>
+      <div class="hero-actions">
+        <a class="btn btn-main" href="#deck">开始浏览 <span class="arr" aria-hidden="true">↓</span></a>
+        <button class="btn btn-ghost" type="button" data-open-index>打开索引 <span class="arr arr-ne" aria-hidden="true">↗</span></button>
+      </div>
+      <p class="hero-meta"><span>12 个瞬间</span><i aria-hidden="true"></i><span>97 条模式</span><i aria-hidden="true"></i><span>14 个领域</span></p>
+    </div>
+    <a class="scroll-cue" href="#deck" aria-label="向下滚动，一屏一个">
+      <span class="cue-mouse" aria-hidden="true"><i></i></span>
+      <span>向下滚动 · 一屏一个</span>
+    </a>
+  </section>
+
+  <!-- Curated visual stories (rendered by app.js) -->
+  <div class="deck" id="deck" aria-label="座舱瞬间影像"></div>
+
+  <!-- Closing -->
+  <section class="closing" id="closing" aria-labelledby="closingTitle">
+    <picture class="closing-media" aria-hidden="true">
+      <source media="(max-width: 720px)" srcset="assets/photos/closing-sm.webp">
+      <img src="assets/photos/closing.webp" alt="" loading="lazy" decoding="async">
+    </picture>
+    <div class="closing-scrim" aria-hidden="true"></div>
+    <div class="closing-inner">
+      <p class="kicker kicker-center"><i aria-hidden="true"></i>END OF THE DECK · 12 MOMENTS</p>
+      <h2 id="closingTitle">一屏，一个瞬间。</h2>
+      <p class="closing-sub">12 个瞬间之外，完整 HMI Atlas 还收录 97 条模式与 17 个 Agent 阶段。<br>按驾驶条件、异常恢复、多屏分工与人因检查项，继续往下查。</p>
+      <div class="closing-actions">
+        <a class="btn btn-main" href="https://linjunwu985-alt.github.io/hmi-pattern-library/" target="_blank" rel="noopener">打开完整模式库 <span class="arr arr-ne" aria-hidden="true">↗</span></a>
+        <button class="btn btn-ghost" type="button" data-open-index>打开精品索引 <span class="arr" aria-hidden="true">→</span></button>
+        <a class="btn btn-ghost" href="#top">回到顶部 <span class="arr arr-up" aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+    <footer class="closing-foot">
+      <div class="cf-brand"><span class="cf-dot" aria-hidden="true"></span><b>座舱瞬间 · HMI MOMENTS</b></div>
+      <span>独立设计研究 · 2026.12</span>
+      <span>影像来源：Pexels · 模式内容：HMI Atlas</span>
+    </footer>
+  </section>
+</main>
+
+<!-- Deck progress rail -->
+<aside class="rail" id="rail" aria-label="瞬间进度"></aside>
+
+<!-- Floating index control -->
+<button class="float-index" id="floatIndex" type="button" data-open-index aria-label="打开精品索引" title="精品索引（⌘K）">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>
+</button>
+
+<!-- Index dialog -->
+<dialog class="index-dialog" id="indexDialog" aria-labelledby="indexTitle">
+  <div class="index-panel">
+    <header class="index-head">
+      <div class="index-title">
+        <p class="kicker">FULL INDEX · 97 PATTERNS</p>
+        <h2 id="indexTitle">精品索引</h2>
+      </div>
+      <label class="index-search">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="m16 16 4.2 4.2"/></svg>
+        <input id="indexSearch" type="search" placeholder="搜索名称、ID 或任务…" autocomplete="off" spellcheck="false" aria-label="搜索模式">
+        <kbd>ESC</kbd>
+      </label>
+      <button class="index-close" id="indexClose" type="button" aria-label="关闭索引">关闭</button>
+    </header>
+    <div class="index-filters" id="indexFilters" role="group" aria-label="按领域筛选"></div>
+    <div class="index-scroll" id="indexList"></div>
+    <footer class="index-foot">
+      <span id="indexCount" aria-live="polite"></span>
+      <span>带 <i class="foot-dot"></i> 标记的是 12 个影像瞬间 · 其余模式在新标签打开 HMI Atlas 设计卡</span>
+    </footer>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="hero.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
